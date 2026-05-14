@@ -4,6 +4,11 @@
 *.pyc
 *.swp
 .DS_Store
+.DS_Store?
+._*
+
+# Claude Code session data
+.claude/
 .atom/
 .build/
 .buildlog/

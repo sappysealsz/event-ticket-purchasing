@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+
+# Claude Code session data
+.claude/
+
+# Backend — environment / secrets
+backend/.env
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
