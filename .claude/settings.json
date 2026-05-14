@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p backend/public backend/src/Controllers backend/src/Services backend/src/Repositories backend/src/Models backend/src/Middleware backend/src/Database backend/src/Helpers backend/database frontend/lib/models frontend/lib/providers frontend/lib/services frontend/lib/screens frontend/lib/widgets frontend/lib/utils frontend/test && echo \"Done\")",
+      "Bash(flutter pub *)",
+      "Bash(flutter analyze *)",
+      "Bash(sed -n '125,135p' /Users/administrator/Documents/Work/event-ticket-purchasing/flutterapp/lib/screens/event_detail_screen.dart)",
+      "Bash(sed -n '44,56p' /Users/administrator/Documents/Work/event-ticket-purchasing/flutterapp/lib/widgets/event_card.dart)",
+      "Bash(sed -n '25,33p' /Users/administrator/Documents/Work/event-ticket-purchasing/flutterapp/lib/widgets/ticket_selector.dart)",
+      "Bash(sed -n '244,252p' /Users/administrator/Documents/Work/event-ticket-purchasing/flutterapp/lib/screens/event_detail_screen.dart)",
+      "Bash(sed -n '115,123p' /Users/administrator/Documents/Work/event-ticket-purchasing/flutterapp/lib/screens/login_screen.dart)",
+      "Bash(flutter test *)"
+    ],
+    "additionalDirectories": [
+      "/Users/administrator/Documents/Work/event-ticket-purchasing/backend"
+    ]
+  }
+}
